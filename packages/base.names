@@ -1,0 +1,13 @@
+# base tools
+bash
+coreutils
+curl
+wget
+tar
+gzip
+unzip
+vim-enhanced
+lsof
+net-tools
+bind-utils
+

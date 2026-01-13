@@ -1,0 +1,9 @@
+# web/tomcat-like stack prerequisites (examples)
+java-1.8.0-openjdk
+openssl
+ca-certificates
+fontconfig
+freetype
+mesa-libGLU
+cairo
+
